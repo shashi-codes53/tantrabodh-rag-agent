@@ -1,0 +1,38 @@
+# Virtual Environment (Excludes heavy dependency folders)
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python Bytecode and Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment Variables & Secrets
+.env
+.env.local
+*.env
+
+# Local Vector Databases & Store Files
+chroma_db/
+faiss_index/
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
